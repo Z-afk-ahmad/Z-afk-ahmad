@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-label="Enterprise AI Data Analyst: how data flows from upload to answers, alerts and reports">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1329"/>
+      <stop offset="1" stop-color="#161437"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#5b6a92"/>
+    </marker>
+    <style>
+      text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .t { font-size: 15px; font-weight: 600; fill: #e8ecf8; }
+      .s { font-size: 12px; fill: #98a3c0; }
+      .box { fill: #141d3b; stroke: #2a3660; stroke-width: 1.2; }
+      .core { fill: #16203f; stroke: #19c3e6; stroke-opacity: 0.6; stroke-width: 1.4; }
+      .ai { fill: #1a1840; stroke: #9b7bff; stroke-opacity: 0.65; stroke-width: 1.4; }
+      .flow { stroke: #5b6a92; stroke-width: 1.6; fill: none; marker-end: url(#arrow); }
+      .chip { fill: #ffffff; fill-opacity: 0.05; stroke: #ffffff; stroke-opacity: 0.12; }
+      .c { font-size: 12px; fill: #c3cbe0; }
+    </style>
+  </defs>
+  <rect width="900" height="380" rx="16" fill="url(#bg)"/>
+
+  <text x="30" y="40" class="t" font-size="17">How it works</text>
+  <text x="30" y="60" class="s">Many companies on one platform; each one only ever sees its own data.</text>
+
+  <!-- Column 1: data in -->
+  <rect x="30" y="92" width="180" height="70" rx="12" class="box"/>
+  <text x="48" y="121" class="t">Upload data</text>
+  <text x="48" y="142" class="s">CSV and Excel files</text>
+  <rect x="30" y="186" width="180" height="70" rx="12" class="box"/>
+  <text x="48" y="215" class="t">Quality checks</text>
+  <text x="48" y="236" class="s">clean, validate, quarantine</text>
+  <path class="flow" d="M120 162 V182"/>
+
+  <!-- Column 2: the core -->
+  <rect x="262" y="120" width="200" height="108" rx="12" class="core"/>
+  <text x="282" y="152" class="t">PostgreSQL</text>
+  <text x="282" y="174" class="s">row-level security per company</text>
+  <text x="282" y="194" class="s">governed business metrics</text>
+  <text x="282" y="214" class="s">read-only analytics role</text>
+  <path class="flow" d="M210 221 H236 V174 H258"/>
+
+  <!-- Column 3: what people get -->
+  <rect x="514" y="84" width="356" height="58" rx="12" class="ai"/>
+  <text x="532" y="109" class="t">AI Workspace</text>
+  <text x="532" y="129" class="s">plain-language questions, every figure traced to its query</text>
+  <rect x="514" y="152" width="356" height="58" rx="12" class="box"/>
+  <text x="532" y="177" class="t">Insights and forecasts</text>
+  <text x="532" y="197" class="s">problems found automatically, with business impact</text>
+  <rect x="514" y="220" width="356" height="58" rx="12" class="box"/>
+  <text x="532" y="245" class="t">Memory, alerts and PDF reports</text>
+  <text x="532" y="265" class="s">decisions and their outcomes, emailed alerts, reports</text>
+  <path class="flow" d="M462 160 H488 V113 H510"/>
+  <path class="flow" d="M462 174 H510"/>
+  <path class="flow" d="M462 190 H488 V249 H510"/>
+
+  <!-- Stack -->
+  <g>
+    <rect x="30" y="316" width="84" height="32" rx="16" class="chip"/><text x="47" y="337" class="c">FastAPI</text>
+    <rect x="124" y="316" width="96" height="32" rx="16" class="chip"/><text x="141" y="337" class="c">Next.js 16</text>
+    <rect x="230" y="316" width="104" height="32" rx="16" class="chip"/><text x="247" y="337" class="c">PostgreSQL</text>
+    <rect x="344" y="316" width="96" height="32" rx="16" class="chip"/><text x="361" y="337" class="c">Claude API</text>
+    <rect x="450" y="316" width="80" height="32" rx="16" class="chip"/><text x="467" y="337" class="c">Docker</text>
+    <rect x="540" y="316" width="140" height="32" rx="16" class="chip"/><text x="557" y="337" class="c">CI: tests + security</text>
+    <rect x="690" y="316" width="180" height="32" rx="16" class="chip"/><text x="707" y="337" class="c">MFA, audit log, RBAC</text>
+  </g>
+</svg>
