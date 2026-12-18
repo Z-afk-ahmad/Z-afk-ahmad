@@ -170,6 +170,6 @@ and the query that produced it.</p>
 ## Contact
 
 <p>
-  <a href="mailto:zizomxt@gmail.com"><img src="https://img.shields.io/badge/Email-zizomxt%40gmail.com-141d3b?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0a1024" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/ziad-ahmad-948487300/"><img src="https://img.shields.io/badge/LinkedIn-Ziad_Ahmad-141d3b?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0a1024" alt="LinkedIn"></a>
+  <a href="mailto:zizomxt@gmail.com"><img src="https://img.shields.io/badge/Email-141d3b?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/ziad-ahmad-948487300/"><img src="https://img.shields.io/badge/LinkedIn-141d3b?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>
 </p>
