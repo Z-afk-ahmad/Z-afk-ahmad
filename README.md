@@ -74,7 +74,7 @@ I care about answers people can check: every figure traced back to the data and 
 
 ## Featured projects
 
-### AI engineering
+<h3><img src="assets/section-ai-engineering.svg" alt="AI Engineering" width="100%"></h3>
 
 <h3>Enterprise AI Data Analyst</h3>
 
@@ -123,7 +123,13 @@ and the query that produced it.</p>
 
 <p><sub>🔒 Private repository. Screenshots show the built-in demo company. A walkthrough is available on request.</sub></p>
 
-### Machine learning
+<br>
+
+---
+
+<br>
+
+<h3><img src="assets/section-machine-learning.svg" alt="Machine Learning" width="100%"></h3>
 
 <table>
   <tr>
