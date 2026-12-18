@@ -76,34 +76,52 @@ I care about answers people can check: every figure traced back to the data and 
 
 ### AI engineering
 
+<h3>Enterprise AI Data Analyst</h3>
+
+<p>A multi-company business-intelligence platform. Companies upload their sales data, ask questions in
+plain language (English or Arabic), and get answers in which every figure can be traced to the data
+and the query that produced it.</p>
+
+<p align="center">
+  <img src="assets/eada-workspace.png" alt="AI Workspace: a plain-language question answered with a ranking chart, a share-of-total chart and the exact figures" width="100%">
+</p>
+
 <table>
   <tr>
-    <td width="56%" valign="top">
-      <img src="assets/enterprise-ai-data-analyst.svg" alt="How Enterprise AI Data Analyst works: upload, quality checks, PostgreSQL, then AI Workspace, insights, memory and reports" width="100%">
+    <td width="50%" valign="top">
+      <img src="assets/eada-overview.png" alt="Overview page: the month's key figures against the month before, and the problems that need attention" width="100%">
+      <p align="center"><sub><b>Overview:</b> the month's key figures and what needs attention</sub></p>
     </td>
-    <td valign="top">
-      <h3>Enterprise AI Data Analyst</h3>
-      <p>A multi-company business-intelligence platform. Companies upload their sales data, ask
-      questions in plain language, and get answers in which every figure can be traced to the
-      query that produced it.</p>
-      <ul>
-        <li>Problems found automatically, with forecasts and their business impact</li>
-        <li>A memory of decisions and whether they worked</li>
-        <li>Alerts by email and executive PDF reports</li>
-        <li>Each company isolated at the database level, with two-step sign-in and an audit log</li>
-        <li>Runs as a full Docker stack, tested and security-scanned in CI</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-141d3b?style=flat-square&logo=fastapi&logoColor=05A88E" alt="FastAPI">
-        <img src="https://img.shields.io/badge/Next.js-141d3b?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-        <img src="https://img.shields.io/badge/PostgreSQL-141d3b?style=flat-square&logo=postgresql&logoColor=6CA6E0" alt="PostgreSQL">
-        <img src="https://img.shields.io/badge/Claude_API-141d3b?style=flat-square&logo=anthropic&logoColor=D4A27F" alt="Claude API">
-        <img src="https://img.shields.io/badge/Docker-141d3b?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
-      </p>
-      <p><sub>🔒 Private repository. A walkthrough is available on request.</sub></p>
+    <td width="50%" valign="top">
+      <img src="assets/eada-business-impact.png" alt="Business Impact page: each problem found in the data, what it costs each month and over six months" width="100%">
+      <p align="center"><sub><b>Business Impact:</b> problems found automatically, with their cost</sub></p>
     </td>
   </tr>
 </table>
+
+<ul>
+  <li>Problems found automatically, with forecasts and their business impact</li>
+  <li>A memory of decisions and whether they worked</li>
+  <li>Alerts by email and executive PDF reports</li>
+  <li>Each company isolated at the database level, with two-step sign-in and an audit log</li>
+  <li>Runs as a full Docker stack, tested and security-scanned in CI</li>
+</ul>
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-141d3b?style=flat-square&logo=fastapi&logoColor=05A88E" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Next.js-141d3b?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/PostgreSQL-141d3b?style=flat-square&logo=postgresql&logoColor=6CA6E0" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Claude_API-141d3b?style=flat-square&logo=anthropic&logoColor=D4A27F" alt="Claude API">
+  <img src="https://img.shields.io/badge/Docker-141d3b?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
+</p>
+
+<details>
+  <summary><b>How it works</b></summary>
+  <br>
+  <img src="assets/enterprise-ai-data-analyst.svg" alt="How Enterprise AI Data Analyst works: upload, quality checks, PostgreSQL, then AI Workspace, insights, memory and reports" width="100%">
+</details>
+
+<p><sub>🔒 Private repository. Screenshots show the built-in demo company. A walkthrough is available on request.</sub></p>
 
 ### Machine learning
 
