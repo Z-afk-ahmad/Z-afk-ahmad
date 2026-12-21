@@ -173,15 +173,30 @@ and the query that produced it.</p>
 business selling $2.3M keeps only $286K, and finds the answer in discounting: above 20% discount,
 every region and every category loses money.</p>
 
+<p align="center">
+  <img src="assets/supply-chain-overview.png" alt="Overview page: total sales, profit, margin, growth and profit leakage, with sales by month, sub-category, state and segment" width="100%">
+  <br><sub><b>1. Overview:</b> sales, profit, margin and growth at a glance</sub>
+</p>
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/supply-chain-overview.png" alt="Overview page: total sales, profit, margin, growth and profit leakage, with sales by month, sub-category, state and segment" width="100%">
-      <p align="center"><sub><b>Overview:</b> sales, profit, margin and growth at a glance</sub></p>
+      <img src="assets/supply-chain-where-profit-leaks.png" alt="Where Profit Leaks page: profit by discount band as a waterfall, margin by region and discount band, and discount against margin for each sub-category" width="100%">
+      <p align="center"><sub><b>2. Where Profit Leaks:</b> profit falls once discounts pass 20%</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/supply-chain-where-profit-leaks.png" alt="Where Profit Leaks page: profit by discount band as a waterfall, margin by region and discount band, and discount against margin for each sub-category" width="100%">
-      <p align="center"><sub><b>Where Profit Leaks:</b> profit falls once discounts pass 20%</sub></p>
+      <img src="assets/supply-chain-people.png" alt="The People Behind the Numbers page: loss-making customers, the 15 customers with the largest losses, and what makes a line lose money" width="100%">
+      <p align="center"><sub><b>3. The People Behind the Numbers:</b> who carries the losses</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/supply-chain-discount-discipline.png" alt="Discount Discipline page: each sales rep's losses and share of deep-discount lines, over four years and against their peers" width="100%">
+      <p align="center"><sub><b>4. Discount Discipline:</b> each rep against their peers</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/supply-chain-where-the-money-goes.png" alt="Where the Money Goes page: profit and margin potential, transactions to fix, and a decomposition tree of the losses" width="100%">
+      <p align="center"><sub><b>5. Where the Money Goes:</b> what fixing it is worth</sub></p>
     </td>
   </tr>
 </table>
