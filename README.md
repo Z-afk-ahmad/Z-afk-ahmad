@@ -159,6 +159,49 @@ and the query that produced it.</p>
   </tr>
 </table>
 
+<br>
+
+---
+
+<br>
+
+<h3><img src="assets/section-data-analysis.svg" alt="Data Analysis" width="100%"></h3>
+
+<h3>Supply Chain Performance: Where Profit Leaks</h3>
+
+<p>A five-page Power BI report on four years of US retail orders (9,994 order lines). It asks why a
+business selling $2.3M keeps only $286K, and finds the answer in discounting: above 20% discount,
+every region and every category loses money.</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/supply-chain-overview.png" alt="Overview page: total sales, profit, margin, growth and profit leakage, with sales by month, sub-category, state and segment" width="100%">
+      <p align="center"><sub><b>Overview:</b> sales, profit, margin and growth at a glance</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/supply-chain-where-profit-leaks.png" alt="Where Profit Leaks page: profit by discount band as a waterfall, margin by region and discount band, and discount against margin for each sub-category" width="100%">
+      <p align="center"><sub><b>Where Profit Leaks:</b> profit falls once discounts pass 20%</sub></p>
+    </td>
+  </tr>
+</table>
+
+<ul>
+  <li>Capping discounts at 20% recovers <b>$138.5K</b>: profit from $286K to $425K, margin from 12.5% to 18.5%</li>
+  <li>155 of 793 customers lose money; 15 of them account for $71K</li>
+  <li>Star schema, 35 DAX measures, Power Query cleaning, and AI visuals (Key Influencers, Decomposition Tree)</li>
+  <li>Sales-rep pages compare each rep's discounting with their peers</li>
+</ul>
+
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-141d3b?style=flat-square&logoColor=white" alt="Power BI">
+  <img src="https://img.shields.io/badge/DAX-141d3b?style=flat-square" alt="DAX">
+  <img src="https://img.shields.io/badge/Power_Query-141d3b?style=flat-square" alt="Power Query">
+  <img src="https://img.shields.io/badge/Data_Modeling-141d3b?style=flat-square" alt="Data Modeling">
+</p>
+
+<p><sub>🔒 Private repository. A walkthrough is available on request.</sub></p>
+
 ## Activity
 
 <picture>
