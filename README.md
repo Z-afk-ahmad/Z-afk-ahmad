@@ -174,6 +174,10 @@ business selling $2.3M keeps only $286K, and finds the answer in discounting: ab
 every region and every category loses money.</p>
 
 <p align="center">
+  <a href="https://z-afk-ahmad.github.io/supply-chain-dashboard/"><img src="https://img.shields.io/badge/%E2%96%B6%20Try%20the%20interactive%20dashboard-f2b84b?style=for-the-badge&labelColor=141d3b" alt="Try the interactive dashboard"></a>
+</p>
+
+<p align="center">
   <img src="assets/supply-chain-overview.png" alt="Overview page: total sales, profit, margin, growth and profit leakage, with sales by month, sub-category, state and segment" width="100%">
   <br><sub><b>1. Overview:</b> sales, profit, margin and growth at a glance</sub>
 </p>
@@ -203,7 +207,7 @@ every region and every category loses money.</p>
 
 <ul>
   <li>Capping discounts at 20% recovers <b>$138.5K</b>: profit from $286K to $425K, margin from 12.5% to 18.5%</li>
-  <li>155 of 793 customers lose money; 15 of them account for $71K</li>
+  <li>155 of 793 customers lose money, $71K in total; the 15 worst account for $37.7K</li>
   <li>Star schema, 35 DAX measures, Power Query cleaning, and AI visuals (Key Influencers, Decomposition Tree)</li>
   <li>Sales-rep pages compare each rep's discounting with their peers</li>
 </ul>
@@ -215,7 +219,7 @@ every region and every category loses money.</p>
   <img src="https://img.shields.io/badge/Data_Modeling-141d3b?style=flat-square" alt="Data Modeling">
 </p>
 
-<p><sub>🔒 Private repository. A walkthrough is available on request.</sub></p>
+<p><sub>🔒 The Power BI file is in a private repository. The <a href="https://z-afk-ahmad.github.io/supply-chain-dashboard/">interactive dashboard</a> is public.</sub></p>
 
 ## Activity
 
